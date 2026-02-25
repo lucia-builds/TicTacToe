@@ -11,7 +11,7 @@ Input validation to prevent overwriting cells or invalid input
 
 Win/draw detection with end-of-game message
 
-Clean and modular code using functions or classes (depending on design)
+Clean and modular code using functions or classes 
 
 📦 Libraries Used:
 random (optional, if one player is a computer)
